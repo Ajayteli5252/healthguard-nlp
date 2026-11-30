@@ -1,0 +1,3 @@
+Model,Accuracy,Macro-F1
+Baseline (claim only),0.796,0.5273
+Evidence-augmented,0.7561,0.562

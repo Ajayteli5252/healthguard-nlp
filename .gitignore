@@ -1,0 +1,12 @@
+.dist/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+saved_models/
+/others file/muril_baseline_final.zip
+/others file/muril_evidence_final.zip

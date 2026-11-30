@@ -1,0 +1,42 @@
+Language,Note,Expected,Predicted,Confidence,Correct
+English,Vaccine factual,True,False,99.7,False
+English,Exercise factual,True,False,98.6,False
+English,Hand hygiene factual,True,False,99.8,False
+English,Antibiotics factual,True,False,99.8,False
+English,Bleach cure false,False,False,99.8,True
+English,Vaccine microchip false,False,False,99.8,True
+English,Alcohol cure false,False,False,99.8,True
+English,Breath test false,False,False,99.6,True
+English,Vitamin C misleading,Misleading,False,99.7,False
+English,Garlic cancer misleading,Misleading,False,99.8,False
+English,Homeopathy diabetes misleading,Misleading,False,98.0,False
+English,Fasting detox misleading,Misleading,False,99.7,False
+Hindi,Exercise factual,True,True,98.7,True
+Hindi,Smoking cancer factual,True,True,91.7,True
+Hindi,Vaccination factual,True,False,94.8,False
+Hindi,5G COVID false,False,False,99.4,True
+Hindi,Hot water COVID false,False,False,99.7,True
+Hindi,Vaccine disability false,False,True,54.8,False
+Hindi,Turmeric milk misleading,Misleading,Misleading,43.4,True
+Hindi,Lemon water cancer misleading,Misleading,False,64.2,False
+Marathi,Smoking cancer factual,True,False,98.9,False
+Marathi,Exercise BP factual,True,True,55.0,True
+Marathi,Vaccination factual,True,True,82.2,True
+Marathi,Cow urine cancer false,False,False,95.9,True
+Marathi,5G COVID false,False,False,99.5,True
+Marathi,Garlic cancer misleading,Misleading,False,94.8,False
+Marathi,Turmeric COVID misleading,Misleading,True,93.3,False
+Bengali,Smoking cancer factual,True,True,98.8,True
+Bengali,Exercise heart factual,True,True,99.7,True
+Bengali,Vaccination factual,True,False,94.8,False
+Bengali,5G COVID false,False,False,99.7,True
+Bengali,Garlic cancer false,False,Misleading,85.8,False
+Bengali,Homeopathy cancer misleading,Misleading,False,98.8,False
+Bengali,Lemon water misleading,Misleading,False,99.8,False
+Gujarati,Smoking cancer factual,True,False,98.7,False
+Gujarati,Exercise heart factual,True,False,99.4,False
+Gujarati,Vaccination factual,True,False,99.6,False
+Gujarati,Cow urine diabetes false,False,False,96.5,True
+Gujarati,5G COVID false,False,False,99.7,True
+Gujarati,Garlic cancer misleading,Misleading,False,58.5,False
+Gujarati,Turmeric COVID misleading,Misleading,False,99.7,False
